@@ -3,4 +3,4 @@ Aqui poderão encontrar conteúdos adicionais, como leituras recomendadas ou exe
 
 [MaxMSP Links](https://github.com/p1nh0/ACE-SDI/wiki/MaxMSP-Links) : aqui poderão encontrar links acerca do MaxMSP.
  
-[Leitura Recomendada](https://github.com/p1nh0/ACE-SDI/wiki/Leitura-Recomendada) aqui poderão encontrar leituras recomendadas e tutoriais.
+[Leitura Recomendada](https://github.com/p1nh0/ACE-SDI/wiki/Leitura-Recomendada) : aqui poderão encontrar leituras recomendadas e tutoriais.
