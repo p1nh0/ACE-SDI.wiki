@@ -1,4 +1,4 @@
-[Computer Vision cv.jit-1.8.0-alpha.zip](https://github.com/Cycling74/cv.jit/releases/download/v1.8.0-alpha/cv.jit-1.8.0-alpha.zip)
+[Computer Vision cv.jit-1.8.0-alpha.zip](https://sourceforge.net/projects/cvjit/files/cv.jit_OSX_v1.7.2.zip/download)
 
 [Biblioteca b.blocks](http://www.ruidias.pt/wp/wp-content/uploads/2018/05/bblocks_13.04.15.zip)
 
