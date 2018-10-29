@@ -5,4 +5,4 @@ Aqui poderão encontrar conteúdos adicionais, como leituras recomendadas ou exe
  
 [Leitura Recomendada](https://github.com/p1nh0/ACE-SDI/wiki/Leitura-Recomendada) : aqui poderão encontrar leituras recomendadas e tutoriais.
 
-Bibliotecas e externals(https://github.com/p1nh0/ACE-SDI/wiki/Bibliotecas-(externals)-p--MaxMSP) : aqui encontrarão os links para descarregar bibliotecas e externals para MaxMSP.
+[Bibliotecas e externals](https://github.com/p1nh0/ACE-SDI/wiki/Bibliotecas-(externals)-p--MaxMSP) : aqui encontrarão os links para descarregar bibliotecas e externals para MaxMSP.
