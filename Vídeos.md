@@ -2,8 +2,8 @@
 
 <a href="https://www.youtube.com/watch?v=dqZyZrN3Pl0" target="_blank">Myron Kreuger - Videoplace</a>
 
-[Myron Kreuger - Critter](https://www.youtube.com/watch?v=VdrujesfIBQ)
+<a href="https://www.youtube.com/watch?v=VdrujesfIBQ" target="_blank">Myron Kreuger - Critter</a>
 
-[Golan Levin - Ted Talk](https://www.youtube.com/watch?v=1G0MzlfMPuM)
+<a href="https://www.youtube.com/watch?v=1G0MzlfMPuM" target="_blank">Golan Levin - Ted Talk</a>
 
-[Golan Levin - Augmented Hands](https://www.youtube.com/watch?v=BducsMORr9U)
+<a href="https://www.youtube.com/watch?v=BducsMORr9U" target="_blank">Golan Levin - Augmented Hands</a>
