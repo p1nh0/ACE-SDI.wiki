@@ -1,4 +1,4 @@
-[Objectos CNMAT (Berkeley)](https://cnmat.berkeley.edu/downloads)
+[Objectos CNMAT (análise áudio, etc...)](https://github.com/CNMAT/CNMAT-Externs/releases/download/v1.0.4/CNMAT_Externals-Max-OSX-v1.0.4-3-g6f0208d-master.zip)
 
 [Computer Vision cv.jit-1.8.0-alpha.zip](https://sourceforge.net/projects/cvjit/files/cv.jit_OSX_v1.7.2.zip/download)
 
